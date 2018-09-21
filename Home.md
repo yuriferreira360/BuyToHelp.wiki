@@ -30,11 +30,11 @@ Devido ao avanço dos meios de comunicação, principalmente a Internet, e os di
 
 # Objetivos
 
-## Objetivo Geral
+** Objetivo Geral **
 
-Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a 	compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
+Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
 
-## Objetivo Específico
+** Objetivo Específico **
 * Analisar sistemas de doações
 * Analisar sistemas de leilões
 * Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
