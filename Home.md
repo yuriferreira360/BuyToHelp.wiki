@@ -2,7 +2,7 @@
 
 # Título
 
-BuyToHelp - Site de compra de produtos através de leilões com finalidade de revestimentos financeiros para instituições.
+BuyToHelp - Site de compra de produtos através de leilões com finalidade de revestimentos financeiros para instituições sociais.
 
 # Aluno
 
@@ -26,3 +26,20 @@ Fato é que a medida que a renda da população Brasileira aumentou, os mesmos n
 A medida que a renda da população aumenta e sua condição de pensamento coletivo é desmotivada por diversos fatores, a mesma população se torna mais conectada. Segundo o site IG que divulgou uma matéria do O Instituto Brasileiro de Geografia e Estatística (IBGE) 70,5% dos lares brasileiros passaram a contar com acesso à internet  em 2017, isso significa 49,2 milhões de domicílios conectados no ano passado, quase o dobro se compararmos com um cenário 2012/2013.
 
 Devido ao avanço dos meios de comunicação, principalmente a Internet, e os dispositivos móveis, percebe-se que uma espaço que pode ser preenchido por site de compras e doações através de um sistema de leilão, visando desburocratizar o processo, aproximar de todas as formas as  instituições dos futuros doadores e conseqüentemente aumentar o estimulo e a cultura no País.
+
+# Objetivo Geral
+
+# Objetivo Específico
+
+# Requisitos Funcionais
+
+# Requisitos Não Funcionais
+
+# Referencial Teórico
+
+Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
+
+_"73% dos brasileiros não se sentem estimulados a realizar doações"_, Fonte: JCNET -  https://www.jcnet.com.br/editorias_noticias.php?codigo=233289
+
+_"Segundo dados do IBGE, núemro de domicílios com acesso à internet no Brasil chegou a 70,5%"_, Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
+
