@@ -41,5 +41,5 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 
 _"73% dos brasileiros não se sentem estimulados a realizar doações"_, Fonte: JCNET -  https://www.jcnet.com.br/editorias_noticias.php?codigo=233289
 
-_"Segundo dados do IBGE, núemro de domicílios com acesso à internet no Brasil chegou a 70,5%"_, Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
+_"Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%"_, Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
 
