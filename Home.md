@@ -28,18 +28,22 @@ Conforme a renda da população aumenta e sua condição de pensamento coletivo 
 
 Devido ao avanço dos meios de comunicação, principalmente a Internet, e os dispositivos móveis, percebe-se que uma espaço que pode ser preenchido por site de compras e doações através de um sistema de leilão, visando desburocratizar o processo, aproximar de todas as formas as  instituições dos futuros doadores e conseqüentemente aumentar o estimulo e a cultura no País.
 
-# Objetivo Geral
+# Objetivos
+
+## Objetivo Geral
 
 Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a 	compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
 
-# Objetivo Específico
+## Objetivo Específico
 * Analisar sistemas de doações
 * Analisar sistemas de leilões
 * Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
 * Estudar e aplicar usabilidade no sistema para os usuários conseguirem rapidamente dominarem sua utilização
 * Desenvolver uma aplicação que integre as funcionaldiades dos dois tipos de sistemas (doações e leilões).
 
-# Requisitos Funcionais
+# Requisitos
+
+## Requisitos Funcionais
 * RF1: Desenvolver Diagrama ER
 * RF2: Desenvolver Design do Site
 * RF2: Desenvolver Design da Dashboard
@@ -50,7 +54,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 * RF7: Sistema de E-mail Marketing para notificações
 * RF8: Integrar compras com API do PagSeguro 
 
-# Requisitos Não Funcionais
+## Requisitos Não Funcionais
 
 * RNF1: Utilizar ultimas versões das tecnologias de desenvolvimento web
 * RNF2: Deve ser desenvolvido utilizando design responsivo, adaptando-se visualmente a diversos dispositivos.
