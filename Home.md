@@ -33,33 +33,32 @@ Devido ao avanço dos meios de comunicação, principalmente a Internet, e os di
 Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a 	compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
 
 # Objetivo Específico
-*Analisar sistemas de doações
-*Analisar sistemas de leilões
-*Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
-*Estudar e aplicar usabilidade no sistema para os usuários conseguirem rapidamente dominarem sua utilização
-*Desenvolver uma aplicação que integre as funcionaldiades dos dois tipos de sistemas (doações e leilões).
+* Analisar sistemas de doações
+* Analisar sistemas de leilões
+* Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
+* Estudar e aplicar usabilidade no sistema para os usuários conseguirem rapidamente dominarem sua utilização
+* Desenvolver uma aplicação que integre as funcionaldiades dos dois tipos de sistemas (doações e leilões).
 
 # Requisitos Funcionais
-*RF1: Desenvolver Diagrama ER
-*RF2: Desenvolver Design do Site
-*RF2: Desenvolver Design da Dashboard
-*RF3: Desenvolver Gerenciador de Usuários e Controle de Sessões
-*RF4: Desenvolver Módulo de Perfil de Usuário e Insituição
-*RF5: Desenvolver Módulo de Gerenciamento de Campanhas
-*RF6: Desenvolver Módulo da De Venda e Compra de Produtos
-*RF7: Sistema de E-mail Marketing para notificações
-*RF8: Integrar compras com API do PagSeguro
+* RF1: Desenvolver Diagrama ER
+* RF2: Desenvolver Design do Site
+* RF2: Desenvolver Design da Dashboard
+* RF3: Desenvolver Gerenciador de Usuários e Controle de Sessões
+* RF4: Desenvolver Módulo de Perfil de Usuário e Insituição
+* RF5: Desenvolver Módulo de Gerenciamento de Campanhas
+* RF6: Desenvolver Módulo da De Venda e Compra de Produtos
+* RF7: Sistema de E-mail Marketing para notificações
+* RF8: Integrar compras com API do PagSeguro 
 
 # Requisitos Não Funcionais
 
-*RNF1: Utilizar ultimas versões das tecnologias de desenvolvimento web
-*RNF2: Deve ser desenvolvido utilizando design responsivo, adaptando-se visualmente a diversos dispositivos.
-*RNF3: Ênfase na usabilidade do usuário
-*RNF4: Um Produto não obrigatoriamente necessita estar relacionado a uma campanha
-*RNF5: Quando um usuário (pessoa física) cadastrar um produto o lucro deve obrigatoriamente ser vinculado a uma instituição
-*RNF6: Deve sempre ser definido um lance inicial
-*RNF7: As camapanhas e produtos devem ter limite de data
-
+* RNF1: Utilizar ultimas versões das tecnologias de desenvolvimento web
+* RNF2: Deve ser desenvolvido utilizando design responsivo, adaptando-se visualmente a diversos dispositivos.
+* RNF3: Ênfase na usabilidade do usuário
+* RNF4: Um Produto não obrigatoriamente necessita estar relacionado a uma campanha
+* RNF5: Quando um usuário (pessoa física) cadastrar um produto o lucro deve obrigatoriamente ser vinculado a uma instituição
+* RNF6: Deve sempre ser definido um lance inicial
+* RNF7: As camapanhas e produtos devem ter limite de data
 
 # Referencial Teórico
 
