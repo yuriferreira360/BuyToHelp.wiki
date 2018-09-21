@@ -43,7 +43,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 
 # Requisitos
 
-## Requisitos Funcionais
+**Requisitos Funcionais**
 * RF1: Desenvolver Diagrama ER
 * RF2: Desenvolver Design do Site
 * RF2: Desenvolver Design da Dashboard
@@ -54,7 +54,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 * RF7: Sistema de E-mail Marketing para notificações
 * RF8: Integrar compras com API do PagSeguro 
 
-## Requisitos Não Funcionais
+**Requisitos Não Funcionais**
 
 * RNF1: Utilizar ultimas versões das tecnologias de desenvolvimento web
 * RNF2: Deve ser desenvolvido utilizando design responsivo, adaptando-se visualmente a diversos dispositivos.
@@ -68,7 +68,9 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
-_"73% dos brasileiros não se sentem estimulados a realizar doações"_, Fonte: JCNET -  https://www.jcnet.com.br/editorias_noticias.php?codigo=233289
+**Fontes:**
 
-_"Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%"_, Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
+"73% dos brasileiros não se sentem estimulados a realizar doações", Fonte: JCNET -  https://www.jcnet.com.br/editorias_noticias.php?codigo=233289
+
+"Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%", Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
 
