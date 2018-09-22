@@ -2,7 +2,7 @@
 
 # Título
 
-BuyToHelp - Site de compra de produtos através de leilões com finalidade de revestimentos financeiros para instituições sociais.
+BuyToHelp - Site de de leilão de produtos com finalidade em investimentos financeiros para instituições sociais.
 
 # Aluno
 
