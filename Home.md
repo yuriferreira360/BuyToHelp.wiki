@@ -79,14 +79,12 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 | Tarefa        | MAN           | ABR           |JUN            |JUL            |AGO            |SET            |OUT            |NOV            |DEZ            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
 |Analise de sistemas similares |          X     |               |               |               |               |               |               |               |               |
-|Criação de Diagrama de casos de uso |          |     X         |               |               |               |               |               |               |               |
-|Modelagem Banco  |               |         X      |               |               |               |               |               |               |               |
-|Desenvolver Design do Projeto |               |               |        X       |    X           |               |               |               |               |               |
-|Desenvolver Gerenciamento de Usuários|          |             |               |    X           |               |               |               |               |               |
-|Desenvolver Perfil de Usuários|          |             |               |               |         X      |               |               |               |               |
-|Desenvolver Módulo de IES|          |             |               |               |               |            X   |             |               |               |
-|Desenvolver Módulo de Prod. Documentos|          |            |               |               |               |               |  X             |               |               |
-|Desenvolver Módulo de Aula|          |            |               |               |               |               |               |   X            |               |
-|Desenvolver Módulo de Dúvidas|            |               |               |               |               |               |               |               |X
-|Desenvolver Sistema de e-mail MKT|            |               |               |               |               |               |               |               |X
-
+|Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
+|Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
+|Desenvolver Design da Dashboard |               |               |        X       |    X           |               |               |               |               |               |
+|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |               |    X           |               |               |               |               |               |
+|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |               |         X      |               |               |               |               |
+|Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |               |               |            X   |             |               |               |
+|Desenvolver Módulo da De Venda e Compra de Produtos|          |            |               |               |               |               |  X             |               |               |
+|Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |               |   X            |               |
+|Integrar compras com API do PagSeguro |            |               |               |               |               |               |               |               |X
