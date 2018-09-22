@@ -52,7 +52,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 * RF5: Desenvolver Módulo de Gerenciamento de Campanhas
 * RF6: Desenvolver Módulo da De Venda e Compra de Produtos
 * RF7: Sistema de E-mail Marketing para notificações
-* RF8: Integrar compras com API do PagSeguro 
+* RF8: Integrar compras com API de Pagamento 
 
 **Requisitos Não Funcionais**
 
@@ -89,4 +89,4 @@ JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disp
 |Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |         X       |               |              |             |               |               |
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      X            |       X         |              |               |               |
 |Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |     X      |              |               |
-|Integrar compras com API do PagSeguro |            |               |               |               |               |               |               |       X        |X
+|Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       X        |X
