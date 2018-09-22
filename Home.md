@@ -50,7 +50,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 * RF3: Desenvolver Gerenciador de Usuários e Controle de Sessões
 * RF4: Desenvolver Módulo de Perfil de Usuário e Insituição
 * RF5: Desenvolver Módulo de Gerenciamento de Campanhas
-* RF6: Desenvolver Módulo da De Venda e Compra de Produtos
+* RF6: Desenvolver Módulo da de Compra de Produtos através de lances
 * RF7: Sistema de E-mail Marketing para notificações
 * RF8: Integrar compras com API de Pagamento 
 
