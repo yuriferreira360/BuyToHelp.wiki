@@ -75,6 +75,8 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 "Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%", Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
 
 
+# Cronograma
+
 
 | Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
