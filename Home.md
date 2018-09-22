@@ -82,9 +82,9 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 |Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
 |Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
 |Desenvolver Design da Dashboard |               |      X          |              |              |               |               |               |               |               |
-|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |               |    X           |               |               |               |               |               |
-|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |               |         X      |               |               |               |               |
+|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          X       |             |               |               |               |               |               |
+|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |       X         |              |               |               |               |               |
 |Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |               |               |            X   |             |               |               |
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |               |               |               |               |  X             |               |               |
-|Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |               |   X            |               |
+|Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |     X            |       X        |               |
 |Integrar compras com API do PagSeguro |            |               |               |               |               |               |               |               |X
