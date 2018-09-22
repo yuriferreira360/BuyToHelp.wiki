@@ -74,3 +74,19 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 
 "Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%", Fonte: IG -  https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html
 
+
+
+| Tarefa        | MAN           | ABR           |JUN            |JUL            |AGO            |SET            |OUT            |NOV            |DEZ            |
+| ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
+|Analise de sistemas similares |          X     |               |               |               |               |               |               |               |               |
+|Criação de Diagrama de casos de uso |          |     X         |               |               |               |               |               |               |               |
+|Modelagem Banco  |               |         X      |               |               |               |               |               |               |               |
+|Desenvolver Design do Projeto |               |               |        X       |    X           |               |               |               |               |               |
+|Desenvolver Gerenciamento de Usuários|          |             |               |    X           |               |               |               |               |               |
+|Desenvolver Perfil de Usuários|          |             |               |               |         X      |               |               |               |               |
+|Desenvolver Módulo de IES|          |             |               |               |               |            X   |             |               |               |
+|Desenvolver Módulo de Prod. Documentos|          |            |               |               |               |               |  X             |               |               |
+|Desenvolver Módulo de Aula|          |            |               |               |               |               |               |   X            |               |
+|Desenvolver Módulo de Dúvidas|            |               |               |               |               |               |               |               |X
+|Desenvolver Sistema de e-mail MKT|            |               |               |               |               |               |               |               |X
+
