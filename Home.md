@@ -76,12 +76,12 @@ Na sequencia será demonstrado o referencial teórico que fundamenta a proposta 
 
 
 
-| Tarefa        | MAN           | ABR           |JUN            |JUL            |AGO            |SET            |OUT            |NOV            |DEZ            |
+| Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
 |Analise de sistemas similares |          X     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
 |Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
-|Desenvolver Design da Dashboard |               |               |        X       |    X           |               |               |               |               |               |
+|Desenvolver Design da Dashboard |               |      X          |              |              |               |               |               |               |               |
 |Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |               |    X           |               |               |               |               |               |
 |Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |               |         X      |               |               |               |               |
 |Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |               |               |            X   |             |               |               |
