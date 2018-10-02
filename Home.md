@@ -34,12 +34,12 @@ Devido ao avanço dos meios de comunicação, principalmente a Internet, e os di
 
 Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
 
-**Objetivo Específico**
+**Objetivos Específicos**
 * Analisar sistemas de doações
 * Analisar sistemas de leilões
 * Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
 * Estudar e aplicar usabilidade no sistema para os usuários conseguirem rapidamente dominarem sua utilização
-* Desenvolver uma aplicação que integre as funcionaldiades dos dois tipos de sistemas (doações e leilões).
+* Desenvolver uma aplicação que integre as funcionalidades dos dois tipos de sistemas (doações e leilões).
 
 # Requisitos
 
@@ -49,8 +49,8 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 * RF2: Desenvolver Design da Dashboard
 * RF3: Desenvolver Gerenciador de Usuários e Controle de Sessões
 * RF4: Desenvolver Módulo de Perfil de Usuário e Insituição
-* RF5: Desenvolver Módulo de Gerenciamento de Campanhas
-* RF6: Desenvolver Módulo da de Compra de Produtos através de lances
+* RF5: Desenvolver Módulo de Gerenciamento de Campanhas com nichos
+* RF6: Desenvolver Módulo de Produtos com categorias e compra através de lances
 * RF7: Sistema de E-mail Marketing para notificações
 * RF8: Integrar compras com API de Pagamento 
 
@@ -80,7 +80,7 @@ JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disp
 
 | Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
-|Analise de sistemas similares |          X     |               |               |               |               |               |               |               |               |
+|Analisar de sistemas similares |          X     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
 |Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
 |Desenvolver Design da Dashboard |               |      X          |              |              |               |               |               |               |               |
