@@ -6,9 +6,9 @@ BuyToHelp - Site de de leilão de produtos com finalidade em investimentos finan
 
 # Aluno
 
-Yuri Ferreira.
+Yuri Ferreira
 
-# Instituição/Curso:
+# Instituição/Curso
 
 Faculdade Tecnologia Senac Pelotas, Analise e desenvolvimento de sistemas.
 
@@ -35,6 +35,9 @@ Devido ao avanço dos meios de comunicação, principalmente a Internet, e os di
 Desenvolver uma site que facilite a divulgação de campanhas de produtos para instituições de causas sociais com finalidade de venda e a compra desses produtos por pessoas físicas utilizando um sistema de leilões. 
 
 **Objetivos Específicos**
+
+De forma menos generalizada e mais detalhada, abaixo seguem os passos ou seja objetivos específicos do trabalho:
+
 * Analisar sistemas de doações
 * Analisar sistemas de leilões
 * Identificar particularidade desses dois tipos de sistemas e verificar a possibilidade de integra-las
@@ -68,7 +71,7 @@ Desenvolver uma site que facilite a divulgação de campanhas de produtos para i
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
-**Fontes:**
+**Referências Bibliográficas:**
 
 IG. Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%. Disponível em: <https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html/> Acesso em: 5 de setembro de 2018
 
