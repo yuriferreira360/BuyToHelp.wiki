@@ -94,6 +94,15 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 * PHP
 * MySQL
 
+# Diagramas
+
+**Diagrama Entidade-Relacionamento**
+[[https://github.com/yuriferreira360/BuyToHelp/blob/master/wiki/img/diagrama-er.jpg]]
+
+**Diagrama Casos de Uso**
+
+[[https://github.com/yuriferreira360/BuyToHelp/blob/master/wiki/img/diagrama-er.jpg]]
+
 # Cronograma
 
 
