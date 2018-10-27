@@ -46,6 +46,8 @@ De forma menos generalizada e mais detalhada, abaixo seguem os passos ou seja ob
 
 # Requisitos
 
+A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcionais projeto, a partir do _brainstorm_.
+
 **Requisitos Funcionais**
 * RF1: Desenvolver Diagrama ER
 * RF2: Desenvolver Design do Site
