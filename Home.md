@@ -96,7 +96,7 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 
 # Diagramas
 
-A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e casos de uso consecutivamente
+A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e de casos de uso consecutivamente
 
 **Diagrama Entidade-Relacionamento**
 ![](https://raw.githubusercontent.com/yuriferreira360/BuyToHelp/master/wiki/imgs/diagrama-er.jpg)
