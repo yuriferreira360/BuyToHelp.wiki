@@ -79,6 +79,18 @@ IG. Segundo dados do IBGE, número de domicílios com acesso à internet no Bras
 
 JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disponível em: <https://www.jcnet.com.br/editorias_noticias.php?codigo=233289/> Acesso em: 17 de setembro de 2018
 
+# Tecnologias Utilizadas
+
+**Front-end:**
+
+* HTML
+* CSS
+* jQuery
+
+**Back-end:**
+
+* PHP
+* MySQL
 
 # Cronograma
 
