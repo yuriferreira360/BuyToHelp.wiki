@@ -109,3 +109,17 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      X            |       X         |              |               |               |
 |Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |     X      |              |               |
 |Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       X        |X
+
+**Legenda**
+
+Tarefas atrasada: ⚠️
+Tarefas em andamento: ⏳
+Tarefas realizada: ✔️
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
+
