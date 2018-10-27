@@ -100,15 +100,15 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 | Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
 |Analisar de sistemas similares |          ✔️     |               |               |               |               |               |               |               |               |
-|Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
-|Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
-|Desenvolver Design da Dashboard |               |      X          |              |              |               |               |               |               |               |
-|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          X       |             |               |               |               |               |               |
-|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |       X         |              |               |               |               |               |
-|Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |         X       |               |              |             |               |               |
-|Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      X            |       X         |              |               |               |
-|Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |     X      |              |               |
-|Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       X        |X
+|Desenvolver Diagrama ER |          |     ✔️        |               |               |               |               |               |               |               |
+|Desenvolver Design do Site  |               |         ✔️      |               |               |               |               |               |               |               |
+|Desenvolver Design da Dashboard |               |      ✔️          |              |              |               |               |               |               |               |
+|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          💻       |             |               |               |               |               |               |
+|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |       💻         |              |               |               |               |               |
+|Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |        💻       |               |              |             |               |               |
+|Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      💻            |       💻        |              |               |               |
+|Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |    💻     |              |               |
+|Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       💻       |💻
 
 **Legenda**
 
@@ -116,10 +116,11 @@ Tarefas atrasada:
 Tarefas em andamento: ⏳
 Tarefas realizada: ✔️
 
-| Simbulo  |      Significado| 
+| Símbolo|      Significado| 
 |----------|:-------------:|
 | ✔️  |  Tarefa concluída | 
-| ⏳ |    Tarefa em Progresso|
-| ⏳ | right-aligned |
+| ⚠️ |    Tarefa atrasada |
+| ⏳ | Tarefa em progresso |
+| 💻 | Tarefa a realizar |
 
 
