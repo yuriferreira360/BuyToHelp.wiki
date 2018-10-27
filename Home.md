@@ -99,7 +99,7 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 
 | Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
-|Analisar de sistemas similares |          X     |               |               |               |               |               |               |               |               |
+|Analisar de sistemas similares |          ✔️     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     X         |               |               |               |               |               |               |               |
 |Desenvolver Design do Site  |               |         X      |               |               |               |               |               |               |               |
 |Desenvolver Design da Dashboard |               |      X          |              |              |               |               |               |               |               |
