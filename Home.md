@@ -79,6 +79,8 @@ IG. Segundo dados do IBGE, número de domicílios com acesso à internet no Bras
 
 JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disponível em: <https://www.jcnet.com.br/editorias_noticias.php?codigo=233289/> Acesso em: 17 de setembro de 2018
 
+PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Disponível em: <https://pplware.sapo.pt/software/como-criar-um-diagrama-eer-com-o-mysql-workbench//> Acesso em: 15 de outubro de 2018
+
 # Tecnologias Utilizadas
 
 **Front-end:**
