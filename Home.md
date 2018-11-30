@@ -73,10 +73,6 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
-**Referências Bibliográficas:**
-
-
-
 # Tecnologias Utilizadas
 
 **Front-end:**
@@ -125,5 +121,10 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 | ⏳ | Tarefa em progresso |
 | 💢 | Tarefa a realizar |
 
-# 
+# Referências Bibliográficas
 
+IG. Segundo dados do IBGE, número de domicílios com acesso à internet no Brasil chegou a 70,5%. Disponível em: <https://tecnologia.ig.com.br/2018-04-27/acesso-a-internet.html/> Acesso em: 5 de setembro de 2018
+
+JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disponível em: <https://www.jcnet.com.br/editorias_noticias.php?codigo=233289/> Acesso em: 17 de setembro de 2018
+
+PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Disponível em: <https://pplware.sapo.pt/software/como-criar-um-diagrama-eer-com-o-mysql-workbench//> Acesso em: 15 de outubro de 2018
