@@ -73,7 +73,7 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
-*Internet*
+**Internet**
 
 A Internet é uma rede mundial que interliga milhões de computadores em todo o mundo, de vários tipos e tamanhos, marcas e modelos e com diferentes sistemas operacionais.
 Portanto, dizendo de modo simples, é uma forma fácil e barata de fazer com que computadores distantes possam se comunicar. 
@@ -83,13 +83,13 @@ Assim, a Internet é formada por computadores comuns e por outros, especiais, os
 
 Uma maneira de entender a Internet é pensar nela como uma rede de redes.
 
-*World wide Web*
+**World wide Web**
 
 É um termo técnico (e anglicismo de tecnologia da informação) que foi traduzido para a língua portuguesa como rede mundial de computadores, também conhecido como Web, que designa um sistema de documentos em hipermídia (hipermédia) que são interligados e executados na Internet.
 
 Os documentos podem estar na forma de vídeos, sons, hipertextos e imagens. Para consultar a informação, pode-se usar um programa de computador chamado navegador web (Internet Explorer, Google Chrome, Mozilla Firefox, Microsoft Edge, Opera etc), para descarregar informações (chamadas "documentos" ou "páginas") de servidores web (ou "sítios") e mostrá-los na tela do usuário.
 
-*Web 2.0*
+**Web 2.0**
 
 A Web 2.0 se baseia no desenvolvimento de uma rede de informações onde cada usuário pode não somente usufruir, mas sim, contribuir. O exemplo mais claro dessa característica é a Wikipédia, onde cada usuário tem a oportunidade de adicionar informações livremente.
 
