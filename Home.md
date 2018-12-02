@@ -73,6 +73,28 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
+*Internet*
+
+A Internet é uma rede mundial que interliga milhões de computadores em todo o mundo, de vários tipos e tamanhos, marcas e modelos e com diferentes sistemas operacionais.
+Portanto, dizendo de modo simples, é uma forma fácil e barata de fazer com que computadores distantes possam se comunicar. 
+
+Apesar de ter uma história relativamente curta, a Internet se revela como um grande fator de comunicação, integração social, armazenamento de informações de todos os tipos e globalização de produtos.
+Assim, a Internet é formada por computadores comuns e por outros, especiais, os servidores, máquinas de alta capacidade, com grande poder de processamento e conexões velozes, controladas por universidades, empresas e órgãos do governo. 
+
+Uma maneira de entender a Internet é pensar nela como uma rede de redes.
+
+*World wide Web*
+
+É um termo técnico (e anglicismo de tecnologia da informação) que foi traduzido para a língua portuguesa como rede mundial de computadores, também conhecido como Web, que designa um sistema de documentos em hipermídia (hipermédia) que são interligados e executados na Internet.
+
+Os documentos podem estar na forma de vídeos, sons, hipertextos e imagens. Para consultar a informação, pode-se usar um programa de computador chamado navegador web (Internet Explorer, Google Chrome, Mozilla Firefox, Microsoft Edge, Opera etc), para descarregar informações (chamadas "documentos" ou "páginas") de servidores web (ou "sítios") e mostrá-los na tela do usuário.
+
+*Web 2.0*
+
+A Web 2.0 se baseia no desenvolvimento de uma rede de informações onde cada usuário pode não somente usufruir, mas sim, contribuir. O exemplo mais claro dessa característica é a Wikipédia, onde cada usuário tem a oportunidade de adicionar informações livremente.
+
+Se conceitua no âmbito essencialmente online. Desta forma, atividades que antes eram feitas de forma offline, com o auxílio de tradicionais programas vendidos em lojas especializadas, passam a ser feitas de forma online, com o uso de ferramentas gratuitas e abertas a todos os usuários.
+
 # Tecnologias Utilizadas
 
 **Front-end:**
@@ -128,3 +150,9 @@ IG. Segundo dados do IBGE, número de domicílios com acesso à internet no Bras
 JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disponível em: <https://www.jcnet.com.br/editorias_noticias.php?codigo=233289/> Acesso em: 17 de setembro de 2018
 
 PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Disponível em: <https://pplware.sapo.pt/software/como-criar-um-diagrama-eer-com-o-mysql-workbench//> Acesso em: 15 de outubro de 2018
+
+UFPA. Definição, Importância da Internet. Disponível em: http://www.ufpa.br/dicas/net1/int-apl.htm Acesso em: 01 de setembro de 2018
+
+Wikipédia. World Wide Web. Disponível em: https://pt.wikipedia.org/wiki/World_Wide_Web Acesso em: 01 de setembro de 2018
+
+Brasilescola. Web 2.0 em. Disponível em: https://brasilescola.uol.com.br/informatica/web-20.htm Acesso em: 01 de setembro de 2018
