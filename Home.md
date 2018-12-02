@@ -99,7 +99,7 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 # Cronograma
 
 
-| Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
+| Tarefa        | SET           | OUT           |NOV            |DEZ            |JAN       |FEV |MARÇO |ABRI        |MAIO  	|JUN
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
 |Analisar de sistemas similares |          ✔️     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     ✔️        |               |               |               |               |               |               |               |
