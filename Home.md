@@ -6,7 +6,7 @@ BuyToHelp - Site de de leilão de produtos com finalidade em investimentos finan
 
 # Aluno
 
-Yuri Ferreira
+Yuri Ferreira <yuritferreira@gmail.com>
 
 # Instituição/Curso
 
