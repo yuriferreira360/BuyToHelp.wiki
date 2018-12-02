@@ -98,8 +98,7 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 
 # Cronograma
 
-
-| Tarefa        | SET           | OUT           |NOV            |DEZ            |JAN       |FEV |MARÇO |ABRI        |MAIO  	|JUN
+| Tarefa        | SET           | OUT           |NOV            |DEZ            |MAR            |MAI            |ABR            |JUN            |JUL            |
 | ------------- | ------------- | ------------- | ------------- |-------------- |-------------- |-------------- |-------------- |-------------- |-------------- |
 |Analisar de sistemas similares |          ✔️     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     ✔️        |               |               |               |               |               |               |               |
@@ -111,6 +110,7 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      💢            |       💢      |              |               |               |
 |Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |    💢    |              |               |
 |Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       💢      |💢
+
 
 **Legenda**
 
