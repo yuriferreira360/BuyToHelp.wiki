@@ -95,7 +95,7 @@ A Web 2.0 se baseia no desenvolvimento de uma rede de informações onde cada us
 
 Se conceitua no âmbito essencialmente online. Desta forma, atividades que antes eram feitas de forma offline, com o auxílio de tradicionais programas vendidos em lojas especializadas, passam a ser feitas de forma online, com o uso de ferramentas gratuitas e abertas a todos os usuários.
 
-**Sistemas similares**
+##Sistemas similares
 
 Para avaliação dos sistemas similares, foram analisados dois sites Superbid e Canal de Doações.
 
