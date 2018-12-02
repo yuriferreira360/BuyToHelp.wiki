@@ -95,6 +95,22 @@ A Web 2.0 se baseia no desenvolvimento de uma rede de informações onde cada us
 
 Se conceitua no âmbito essencialmente online. Desta forma, atividades que antes eram feitas de forma offline, com o auxílio de tradicionais programas vendidos em lojas especializadas, passam a ser feitas de forma online, com o uso de ferramentas gratuitas e abertas a todos os usuários.
 
+**Sistemas similares**
+
+Para avaliação dos sistemas similares, foram analisados dois sites Superbid e Canal de Doações.
+
+**Superbid**
+
+Superbid é um site tradicional de promoções de leilões de ativos agregando participantes pela internet além de disponibilizar um auditório para o pregão físico, visando facilitar a vida de quem tem máquinas, carros, caminhões, tratores, veículos de frota, máquinas pesadas, eletroeletrônicos e imóveis para vender, bem como a de quem quer comprar. A maioria dos bens vendidos é usada, porém peças e eventualmente carros são vendidos sem uso.
+
+[https://www.superbid.net/](https://www.superbid.net/)
+
+**Canal de Doações**
+
+É um site que possibilita de forma universal, rápida, segura e eficaz, a melhor maneira de fazer doações e ajudar pessoas carentes, diretamente ou através de instituições sérias, inclusive podendo doar produtos novos ou usados, sangue, voluntariado ou qualquer outro item ou forma de ajudar alguém sem fins lucrativos ou contrapartida. 
+
+[http://www.canaldedoacoes.org](http://www.canaldedoacoes.org)
+
 # Tecnologias Utilizadas
 
 **Front-end:**
