@@ -133,7 +133,7 @@ Um exemplo de empreendedorismo social nesta área é a Risü, uma plataforma onl
 A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e de casos de uso consecutivamente
 
 **Diagrama Entidade-Relacionamento**
-![](https://raw.githubusercontent.com/yuriferreira360/BuyToHelp/master/wiki/imgs/diagrama-er.jpg)
+![](https://raw.githubusercontent.com/yuriferreira360/BuyToHelp/master/wiki/imgs/diagrama-er.png)
 
 **Diagrama de Casos de Uso**
 ![](https://raw.githubusercontent.com/yuriferreira360/BuyToHelp/master/wiki/imgs/diagrama-casos-de-uso.jpg)
