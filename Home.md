@@ -73,27 +73,20 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
-**Internet**
+**Cultura de doação**
+A cultura de doação de um país é um indício da maturidade e evolução da consciência coletiva de uma sociedade. Ou seja, podemos entender que, quanto mais elevada é a cultura de doação de um país, mais pessoas possuem o entendimento de que elas também são parte da transformação positiva da sociedade e, também, são responsáveis para que essa transformação aconteça.
 
-A Internet é uma rede mundial que interliga milhões de computadores em todo o mundo, de vários tipos e tamanhos, marcas e modelos e com diferentes sistemas operacionais.
-Portanto, dizendo de modo simples, é uma forma fácil e barata de fazer com que computadores distantes possam se comunicar. 
+Em todos os quesitos, em termos proporcionais, o Brasil não figurou entre os 10 primeiros países. A análise sob a ótica da proporcionalidade é feita para colocar todos os países no mesmo ponto de partida, para medir essencialmente o percentual da população que realizam ações solidárias e assim evitar que países com grande população como China, Índia, Estados Unidos e Brasil tenham vantagem em relação a países menores e com populações consideravelmente menores.
 
-Apesar de ter uma história relativamente curta, a Internet se revela como um grande fator de comunicação, integração social, armazenamento de informações de todos os tipos e globalização de produtos.
-Assim, a Internet é formada por computadores comuns e por outros, especiais, os servidores, máquinas de alta capacidade, com grande poder de processamento e conexões velozes, controladas por universidades, empresas e órgãos do governo. 
+Muitos podem acreditar que o Brasil não é um país com uma cultura de doação evoluída por não ser um país rico. Esta análise é completamente equivocada, visto que muitos países com PIB menor que o do Brasil e, portanto, relativamente mais pobres ou com menos capacidade de investimento, ocupam posições mais elevadas no World Giving Index, como é o caso de Myanmar.
 
-Uma maneira de entender a Internet é pensar nela como uma rede de redes.
+**Porque o Brasil ainda não desenvolveu uma consciência avançada de solidariedade?**
 
-**World wide Web**
+Esses dados podem até soar estranhos para muitas pessoas, afinal, sempre criamos o entendimento de que o povo brasileiro é solidário, acolhedor e hospitaleiro. De fato, nossa população possui um enorme potencial para a solidariedade. Porém, nossa cultura de doação ainda é afetada por questões políticas, econômicas e sociais.
 
-É um termo técnico (e anglicismo de tecnologia da informação) que foi traduzido para a língua portuguesa como rede mundial de computadores, também conhecido como Web, que designa um sistema de documentos em hipermídia (hipermédia) que são interligados e executados na Internet.
+Alguma vez você já imaginou como as decisões de nossos políticos poderiam impactar tanto na criação de uma consciência coletiva para o bem-estar da sociedade?
 
-Os documentos podem estar na forma de vídeos, sons, hipertextos e imagens. Para consultar a informação, pode-se usar um programa de computador chamado navegador web (Internet Explorer, Google Chrome, Mozilla Firefox, Microsoft Edge, Opera etc), para descarregar informações (chamadas "documentos" ou "páginas") de servidores web (ou "sítios") e mostrá-los na tela do usuário.
-
-**Web 2.0**
-
-A Web 2.0 se baseia no desenvolvimento de uma rede de informações onde cada usuário pode não somente usufruir, mas sim, contribuir. O exemplo mais claro dessa característica é a Wikipédia, onde cada usuário tem a oportunidade de adicionar informações livremente.
-
-Se conceitua no âmbito essencialmente online. Desta forma, atividades que antes eram feitas de forma offline, com o auxílio de tradicionais programas vendidos em lojas especializadas, passam a ser feitas de forma online, com o uso de ferramentas gratuitas e abertas a todos os usuários.
+Com uma mentalidade voltada a planejamento de curto prazo, nós criamos e aprovamos leis e investimentos pouco eficazes e que em pouco tempo tornam-se obsoletos e ineficientes. Investimentos errados em infraestrutura, saúde pública, segurança e educação ao longo das décadas, nos levaram a uma realidade com diversos problemas que contribuem para uma cultura de doação atrasada.
 
 ## Sistemas similares
 
@@ -168,7 +161,3 @@ JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disp
 PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Disponível em: <https://pplware.sapo.pt/software/como-criar-um-diagrama-eer-com-o-mysql-workbench//> Acesso em: 15 de outubro de 2018
 
 UFPA. Definição, Importância da Internet. Disponível em: http://www.ufpa.br/dicas/net1/int-apl.htm Acesso em: 01 de setembro de 2018
-
-Wikipédia. World Wide Web. Disponível em: https://pt.wikipedia.org/wiki/World_Wide_Web Acesso em: 01 de setembro de 2018
-
-Brasilescola. Web 2.0 em. Disponível em: https://brasilescola.uol.com.br/informatica/web-20.htm Acesso em: 01 de setembro de 2018
