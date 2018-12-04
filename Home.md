@@ -141,8 +141,8 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 |Desenvolver Design do Site  |               |         ✔️      |               |               |               |               |               |               |               |
 |Desenvolver Design da Dashboard |               |      ✔️          |              |              |               |               |               |               |               |
 |Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          ✔️       |             |               |               |               |               |               |
-|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |      💢         |              |               |               |               |               |
-|Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |        💢       |               |              |             |               |               |
+|Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |      ✔️         |              |               |               |               |               |
+|Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |        ⏳       |               |              |             |               |               |
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      💢            |       💢      |              |               |               |
 |Sistema de E-mail Marketing para notificações|          |            |               |               |               |               |    💢    |              |               |
 |Integrar compras com API de Pagamento |            |               |               |               |               |               |               |       💢      |💢
