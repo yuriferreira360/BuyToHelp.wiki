@@ -109,6 +109,12 @@ Superbid é um site tradicional de promoções de leilões de ativos agregando p
 
 [http://www.canaldedoacoes.org](http://www.canaldedoacoes.org)
 
+**Risü**
+
+Um exemplo de empreendedorismo social nesta área é a Risü, uma plataforma online que conecta pessoas, ONG’s e mais de 300 lojas online. As lojas disponibilizam de cupom de desconto na plataforma e ofertas para quem optar fazer a diferença em suas compras pela Risü. Parte do valor da compra vira doação para uma ONG à escolha do consumidor, sem que ele pague nada a mais por isso. 
+
+[https://risu.com.br/](https://risu.com.br/)
+
 # Tecnologias Utilizadas
 
 **Front-end:**
