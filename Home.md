@@ -74,6 +74,7 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 Na sequencia será demonstrado o referencial teórico que fundamenta a proposta do projeto para a criação de uma site compras e doações através de um sistema de leilão.
 
 **Cultura de doação**
+
 A cultura de doação de um país é um indício da maturidade e evolução da consciência coletiva de uma sociedade. Ou seja, podemos entender que, quanto mais elevada é a cultura de doação de um país, mais pessoas possuem o entendimento de que elas também são parte da transformação positiva da sociedade e, também, são responsáveis para que essa transformação aconteça.
 
 Em todos os quesitos, em termos proporcionais, o Brasil não figurou entre os 10 primeiros países. A análise sob a ótica da proporcionalidade é feita para colocar todos os países no mesmo ponto de partida, para medir essencialmente o percentual da população que realizam ações solidárias e assim evitar que países com grande população como China, Índia, Estados Unidos e Brasil tenham vantagem em relação a países menores e com populações consideravelmente menores.
