@@ -89,6 +89,10 @@ Alguma vez você já imaginou como as decisões de nossos políticos poderiam im
 
 Com uma mentalidade voltada a planejamento de curto prazo, nós criamos e aprovamos leis e investimentos pouco eficazes e que em pouco tempo tornam-se obsoletos e ineficientes. Investimentos errados em infraestrutura, saúde pública, segurança e educação ao longo das décadas, nos levaram a uma realidade com diversos problemas que contribuem para uma cultura de doação atrasada.
 
+Além disso, a falta de investimento em infraestrutura e mobilidade faz com que uma grande parcela de brasileiros gaste entre três e quatro horas somente no deslocamento de ida e volta do trabalho. Somando-se a isso a carga de trabalho média de um trabalhador comum, temos entre onze e doze horas do dia tomadas por atividades laborais, sem contar as demais responsabilidades cotidianas (família, estudos, aprimoramento profissional, etc) que estão na lista de prioridades das pessoas e a jornada de trabalho pouco flexível do Brasil. Assim, a disponibilidade das pessoas em realizar trabalhos voluntários no Brasil acaba sendo muito menor do que em países com uma cultura de doação evoluída.
+
+Como já dito anteriormente, a cultura da doação é um dos elementos fundamentais para a construção de uma consciência coletiva, pois o ato de doar altera a percepção da realidade das pessoas e cria um senso de urgência muito mais forte naqueles que, de alguma forma, realizam doações.
+
 ## Sistemas similares
 
 Para avaliação dos sistemas similares, foram analisados dois sites _Superbid_ e _Canal de Doações_.
@@ -135,8 +139,8 @@ A seguir serão demonstrados os diagramas, sendo eles entidade-relacionamento e 
 |Analisar de sistemas similares |          ✔️     |               |               |               |               |               |               |               |               |
 |Desenvolver Diagrama ER |          |     ✔️        |               |               |               |               |               |               |               |
 |Desenvolver Design do Site  |               |         ✔️      |               |               |               |               |               |               |               |
-|Desenvolver Design da Dashboard |               |      ⏳          |              |              |               |               |               |               |               |
-|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          💢       |             |               |               |               |               |               |
+|Desenvolver Design da Dashboard |               |      ✔️          |              |              |               |               |               |               |               |
+|Desenvolver Gerenciador de Usuários e Controle de Sessões|          |             |          ✔️       |             |               |               |               |               |               |
 |Desenvolver Módulo de Perfil de Usuário e Insituição|          |             |               |      💢         |              |               |               |               |               |
 |Desenvolver Módulo de Gerenciamento de Campanhas|          |             |               |        💢       |               |              |             |               |               |
 |Desenvolver Módulo da De Venda e Compra de Produtos|          |            |            |            |      💢            |       💢      |              |               |               |
@@ -161,4 +165,8 @@ JCNET. 73% dos brasileiros não se sentem estimulados a realizar doações. Disp
 
 PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Disponível em: <https://pplware.sapo.pt/software/como-criar-um-diagrama-eer-com-o-mysql-workbench//> Acesso em: 15 de outubro de 2018
 
-UFPA. Definição, Importância da Internet. Disponível em: http://www.ufpa.br/dicas/net1/int-apl.htm Acesso em: 01 de setembro de 2018
+Politize. Enajamento Social: Por que a cultura de doação no Brasil é atrasada? . Disponível em: <https://www.politize.com.br/cultura-de-doacao-no-brasil///> Acesso em: 01 de dezembro de 2018
+
+Politize. Engajamento Social: Por que a cultura de doação no Brasil é atrasada? . Disponível em: <https://www.politize.com.br/cultura-de-doacao-no-brasil///> Acesso em: 01 de dezembro de 2018
+
+Mobiliza. O que precisamos para promover a cultura de doação . Disponível em: <https://captadores.org.br/2016/06/22/o-que-precisamos-para-promover-a-cultura-de-doacao////> Acesso em: 01 de dezembro de 2018
