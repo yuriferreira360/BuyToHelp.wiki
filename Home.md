@@ -57,7 +57,7 @@ A seguir serão mostrados os Requisitos Funcionais e não Requisitos Não Funcio
 * RF5: Desenvolver Módulo de Gerenciamento de Campanhas com nichos
 * RF6: Desenvolver Módulo de Produtos com categorias e compra através de lances
 * RF7: Sistema de E-mail Marketing para notificações
-* RF8: Integrar compras com API de Pagamento 
+* RF8: Integrar compras com API de Pagamento PagSeguro
 
 **Requisitos Não Funcionais**
 
