@@ -95,7 +95,7 @@ Como já dito anteriormente, a cultura da doação é um dos elementos fundament
 
 ## Sistemas similares
 
-Para avaliação dos sistemas similares, foram analisados dois sites _Superbid_ e _Canal de Doações_.
+Para avaliação dos sistemas similares, foram analisados três sites _Superbid_ , _Canal de Doações_ e _Risü_.
 
 **Superbid**
 
