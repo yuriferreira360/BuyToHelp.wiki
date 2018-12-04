@@ -167,6 +167,4 @@ PPLWARE. MySQL Workbench: Como criar um Diagrama EER com o MySQL WorkBench? . Di
 
 Politize. Enajamento Social: Por que a cultura de doação no Brasil é atrasada? . Disponível em: <https://www.politize.com.br/cultura-de-doacao-no-brasil///> Acesso em: 01 de dezembro de 2018
 
-Politize. Engajamento Social: Por que a cultura de doação no Brasil é atrasada? . Disponível em: <https://www.politize.com.br/cultura-de-doacao-no-brasil///> Acesso em: 01 de dezembro de 2018
-
 Mobiliza. O que precisamos para promover a cultura de doação . Disponível em: <https://captadores.org.br/2016/06/22/o-que-precisamos-para-promover-a-cultura-de-doacao////> Acesso em: 01 de dezembro de 2018
